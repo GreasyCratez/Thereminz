@@ -1,0 +1,18 @@
+{
+  "name": "Thereminz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Thmz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/thereminz-arm32.so",
+  "file64": "VST/thereminz-arm64.so",
+  "description": "A theremin you play in the air on the screen: closer to the rod is higher, further up is louder, and lifting your finger lets the note fade. Keys and pads move the same hand. Pull draws the pitch to a scale without steps. Then it gets strange: three ghost hands follow, mirror, echo or orbit yours, gestures are recorded and loop in time with the MPC, and the field has weather, radio stations, feedback and ring modulation. Tube, vowels, four speakers, echo and hall.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
